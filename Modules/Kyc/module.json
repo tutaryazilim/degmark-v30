@@ -1,0 +1,11 @@
+{
+    "name": "Kyc",
+    "alias": "kyc",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Kyc\\app\\Providers\\KycServiceProvider"
+    ],
+    "files": []
+}
